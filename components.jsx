@@ -32,7 +32,7 @@ function Hero({ data, theme }) {
           <a href="#ai-projects">Projects</a>
           <a href="#writing">Writing</a>
           <a href="#contact">Contact</a>
-          <a href="uploads/N%20Mendes%20Product%20Resume.pdf" download className="nav-resume">
+          <a href="uploads/Naama-Mendes-Resume.pdf" download="Naama Mendes Resume.pdf" className="nav-resume">
             <span className="resume-arrow">↓</span> Resume
           </a>
         </nav>
@@ -354,7 +354,7 @@ function Footer({ data }) {
           </h3>
           <a href={`mailto:${data.email}`} className="foot-mail">{data.email}</a>
           <a href={`tel:${data.phone.replace(/[^0-9+]/g, "")}`} className="foot-phone">{data.phone}</a>
-          <a href="uploads/N%20Mendes%20Product%20Resume.pdf" download className="foot-resume">↓ Download resume</a>
+          <a href="uploads/Naama-Mendes-Resume.pdf" download="Naama Mendes Resume.pdf" className="foot-resume">↓ Download resume</a>
         </div>
       </div>
       <div className="foot-meta">
